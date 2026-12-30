@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+*.log
+dist/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.vercel/
+.DS_Store
+

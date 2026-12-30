@@ -1,0 +1,124 @@
+.nav-wrap.suite-nav { margin-bottom: 0 }
+.suite-header-actions, .suite-inline, .calendar-nav { display: flex; align-items: center; gap: 10px }
+.sync-label { font-size: 12px; color: #d0ddec; display: flex; align-items: center; gap: 7px }
+.sync-label i { width: 7px; height: 7px; border-radius: 50%; background: #dfbd7d }
+.suite-bell, .focus-settings, .timer-secondary, .suite-icon, .calendar-nav button, .chart-controls button {
+  display: inline-grid; place-items: center; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); width: 38px; height: 38px
+}
+.suite-bell { position: relative; background: #ffffff12; border-color: #ffffff30; color: white }
+.suite-bell b { position: absolute; top: -5px; right: -5px; background: #e4c287; color: #13243a; border-radius: 20px; font-size: 10px; padding: 2px 5px }
+.suite-hero { color: #f6f5f0; padding: 27px 0 42px; position: relative; overflow: hidden; background: radial-gradient(ellipse at 85% 20%,#3b6083,transparent 45%),linear-gradient(120deg,#091a30,#183651) }
+.suite-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#c6dcf012 1px,transparent 1px),linear-gradient(90deg,#c6dcf012 1px,transparent 1px); background-size: 50px 50px; mask-image: linear-gradient(90deg,transparent 25%,black) }
+.suite-hero .container { position: relative; z-index: 1 }
+.suite-hero .kicker { color: #e5c48a }
+.suite-hero h1 { font: 400 clamp(42px,5.5vw,82px)/1.05 Georgia,serif; letter-spacing: -.06em; margin: 10px 0 }
+.suite-hero p { margin: 0; color: #d3deeb; line-height: 1.6 }
+.suite-hero .explorer-back { margin-bottom: 18px }
+.suite-layout { display: grid; grid-template-columns: 205px minmax(0,1fr); gap: clamp(18px,2.5vw,38px); padding-block: 25px 70px; align-items: start }
+.suite-sidebar { position: sticky; top: 95px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); padding: 14px }
+.suite-sidebar-label { color: var(--gold); font-size: 10px; font-weight: 750; letter-spacing: .16em; padding: 8px 9px 13px }
+.suite-sidebar nav { display: grid; gap: 4px }
+.suite-sidebar button, .suite-tabs button, .timer-modes button {
+  display: flex; align-items: center; gap: 10px; border: 0; border-radius: 9px; background: transparent; color: var(--muted); font-weight: 600; font-size: 14px; padding: 11px
+}
+.suite-sidebar button.active, .suite-tabs button.active, .timer-modes button.active { color: var(--accent); background: var(--soft) }
+.suite-main, .suite-stack { min-width: 0; display: grid; gap: 16px }
+.suite-welcome h2 { font-size: clamp(32px,3.6vw,55px); margin: 8px 0 3px }
+.suite-welcome p { color: var(--muted); font-size: 14px; margin: 0 }
+.suite-metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px }
+.suite-metrics article, .suite-card { border: 1px solid var(--line); background: var(--surface); border-radius: 17px; padding: clamp(16px,2.3vw,28px) }
+.suite-metrics article { display: grid; gap: 7px }
+.suite-metrics span, .suite-metrics small, .suite-muted, .suite-empty, .chart-foot { color: var(--muted); font-size: 13px }
+.suite-metrics strong { font: 400 clamp(30px,3.2vw,48px)/1 Georgia,serif; letter-spacing: -.05em }
+.goal-track, .bar-track { background: var(--soft); border-radius: 10px; overflow: hidden }
+.goal-track { height: 6px; margin-top: 5px }
+.goal-track i { display: block; height: 100%; background: #b78b43; border-radius: inherit; transition: width .3s }
+.suite-dashboard-grid { display: grid; grid-template-columns: minmax(270px,1fr) minmax(0,1.2fr); gap: 16px; align-items: stretch }
+.focus-panel { padding: clamp(16px,2.3vw,28px); border-radius: 18px; color: #f3f5fa; background: radial-gradient(ellipse at 80% 10%,#355879,transparent 45%),linear-gradient(145deg,#0a1b32,#17334f); border: 1px solid #36516d }
+.focus-top, .chart-controls, .calendar-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px }
+.focus-top .kicker { color: #e5c48a }
+.focus-top h2, .suite-card-heading h2 { font-size: clamp(24px,2.5vw,36px); margin: 5px 0 0 }
+.focus-settings, .timer-secondary { color: #e7edf5; background: #ffffff0c; border-color: #ffffff35 }
+.timer-modes, .suite-tabs { display: flex; flex-wrap: wrap; gap: 5px; margin: 16px 0 }
+.timer-modes { background: #06142655; border-radius: 12px; padding: 4px; justify-content: center }
+.timer-modes button { color: #c4d1e1; font-size: 12px; padding: 8px 10px }
+.timer-modes button.active { background: #ffffff1c; color: #f3d599 }
+.timer-dial { width: min(205px,80%); aspect-ratio: 1; border-radius: 50%; padding: 5px; margin: 18px auto; box-shadow: 0 0 35px #d8b77918 }
+.timer-dial-inner { width: 100%; height: 100%; border-radius: 50%; background: #132b45; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 6px solid #18334f }
+.timer-dial-inner span, .timer-dial-inner small { color: #b9c9da; font-size: 12px }
+.timer-dial-inner strong { font-size: clamp(34px,4vw,56px); font-weight: 550; font-variant-numeric: tabular-nums; letter-spacing: -.06em; line-height: 1.3 }
+.timer-actions { display: flex; justify-content: center; gap: 10px }
+.timer-start, .suite-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 10px; background: #e4c287; color: #13243a; padding: 11px 17px; font-size: 14px; font-weight: 700 }
+.timer-start { min-width: 110px }
+.timer-settings, .suite-form { display: grid; gap: 12px }
+.timer-settings { margin-top: 16px; padding-top: 15px; border-top: 1px solid #ffffff30 }
+.timer-settings label, .suite-form label { display: grid; gap: 5px; font-size: 13px; font-weight: 600 }
+.timer-settings input { background: #ffffff12; color: white; border: 1px solid #ffffff35; border-radius: 8px; padding: 8px }
+.timer-settings button { background: #e4c287; color: #13243a; border-radius: 8px; padding: 8px; font-weight: 650 }
+.timer-settings small { color: #b9c9da; font-size: 11px }
+.suite-card-heading { display: flex; align-items: center; gap: 9px; margin-bottom: 14px }
+.suite-card-heading > span, .suite-aside-icon { width: 36px; height: 36px; border-radius: 10px; background: var(--soft); color: var(--accent); display: grid; place-items: center; flex-shrink: 0 }
+.suite-card-heading h2 { margin: 0; font-size: clamp(22px,2.2vw,32px) }
+.chart-controls { color: var(--muted); font-size: 13px; margin-top: 20px }
+.chart-controls > div { display: flex; gap: 5px }
+.chart-controls button, .calendar-nav button { width: 30px; height: 30px }
+.chart-controls button:disabled { opacity: .4 }
+.bar-chart { height: clamp(160px,18vw,260px); display: flex; align-items: stretch; gap: clamp(5px,1vw,14px); padding: 15px 0 0 }
+.bar-column { display: flex; flex-direction: column; align-items: center; flex: 1; min-width: 0; gap: 8px; color: var(--muted); font-size: 11px }
+.bar-track { display: flex; align-items: end; justify-content: center; width: 100%; flex: 1; border-radius: 8px; background: var(--soft) }
+.chart-bar { width: 100%; background: #6685a7; border-radius: 7px 7px 0 0; min-height: 2px }
+.chart-bar.today { background: #b88a44 }
+.chart-foot { margin-top: 14px; font-size: 11px }
+.suite-form input, .suite-form select {
+  width: 100%; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--ink); padding: 10px 12px; font-weight: 400; font-size: 14px
+}
+.suite-form-row { display: flex; gap: 10px; flex-wrap: wrap }
+.suite-form-row > label { flex: 1; min-width: 110px }
+.suite-form .suite-primary { justify-self: start }
+.suite-form .suite-check { display: flex; align-items: center; gap: 9px }
+.suite-check input, .suite-list-line input { width: 17px; height: 17px; accent-color: #365d84 }
+.suite-list-line { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 13px 0; border-top: 1px solid var(--line) }
+.suite-list-line span, .suite-list-line strong, .suite-list-line small { display: block }
+.suite-list-line strong { font-size: 15px; font-weight: 650 }
+.suite-list-line small { color: var(--muted); font-size: 12px; margin-top: 3px }
+.suite-list-line label { display: flex; align-items: center; gap: 10px }
+.task-done strong { text-decoration: line-through; color: var(--muted) }
+.suite-icon { width: 32px; height: 32px; color: var(--muted) }
+.suite-text { background: transparent; border: 0; color: var(--accent); font-size: 13px; font-weight: 650; padding: 6px 0 }
+.suite-tabs { margin: 0 0 12px }
+.suite-tabs button { padding: 7px 12px; border: 1px solid var(--line); font-size: 13px }
+.calendar-toolbar { flex-wrap: wrap; margin-bottom: 15px }
+.calendar-toolbar .suite-tabs { margin: 0 }
+.calendar-nav strong { font-size: 14px; text-align: center }
+.calendar-grid { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: 3px }
+.calendar-day-name { color: var(--muted); font-size: 11px; text-align: center; padding: 6px 0 }
+.calendar-cell { min-height: clamp(54px,6vw,94px); padding: 7px; display: flex; flex-direction: column; align-items: start; gap: 3px; overflow: hidden; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 7px }
+.calendar-cell strong { font-size: 13px; font-weight: 600 }
+.calendar-cell.outside { opacity: .5 }
+.calendar-cell.selected { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold) }
+.calendar-cell.current strong { color: var(--gold) }
+.calendar-cell small { display: block; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border-radius: 4px; background: var(--soft); color: var(--accent); font-size: 9px; padding: 2px 4px }
+.week-view .calendar-cell { min-height: 145px }
+.notice-line { display: grid; gap: 4px; text-align: left; width: 100%; border: 0; border-top: 1px solid var(--line); padding: 12px 6px; background: transparent; color: var(--ink) }
+.notice-line.unread { background: var(--soft) }
+.notice-line small { color: var(--muted); font-size: 11px }
+@media(max-width: 1080px) {
+  .suite-layout { grid-template-columns: 165px minmax(0,1fr); gap: 15px }
+  .suite-dashboard-grid { grid-template-columns: 1fr }
+}
+@media(max-width: 740px) {
+  .suite-layout { display: block; padding-top: 14px }
+  .suite-sidebar { position: static; padding: 6px; margin-bottom: 15px; overflow-x: auto }
+  .suite-sidebar-label { display: none }
+  .suite-sidebar nav { display: flex; width: max-content; gap: 4px }
+  .suite-sidebar button { padding: 8px; gap: 5px; font-size: 12px }
+  .suite-metrics { gap: 6px }
+  .suite-metrics article { padding: 10px; border-radius: 11px }
+  .suite-metrics strong { font-size: 27px }
+  .suite-metrics span, .suite-metrics small { font-size: 10px }
+  .suite-header-actions .sync-label { display: none }
+  .calendar-cell { padding: 4px; min-height: 43px }
+  .calendar-cell small { font-size: 0; height: 5px; background: var(--gold) }
+  .week-view .calendar-cell { min-height: 80px }
+}
+

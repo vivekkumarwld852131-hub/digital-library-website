@@ -1,0 +1,8 @@
+.nav-wrap.request-nav { margin-bottom: 0 }
+.request-nav .nav-actions a { color: #dce6f2; font-size: 14px; font-weight: 600; padding: 8px }
+.request-content { padding-block: 28px 70px; min-height: 45vh }
+.request-form-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: clamp(20px,3vw,38px) }
+.request-form-panel h2 { font-size: clamp(26px,3vw,40px); margin: 12px 0 }
+.request-form-panel p { color: var(--muted); line-height: 1.6 }
+.request-form-panel .catalog-detail-link { display: inline-flex; margin-top: 14px }
+.request-aside-icon { background: var(--soft); color: var(--accent); border-radius: 12px; width: 46px; height: 46px; display: grid; place-items: center }

@@ -1,0 +1,51 @@
+.workspace-nav { margin-bottom: 0 }
+.workspace-home { display: inline-flex; align-items: center; gap: 5px; color: #e6edf6; font-size: .85rem }
+.workspace-hero { background: radial-gradient(ellipse at 80% 10%, #34577c, transparent 45%), linear-gradient(115deg,#102039,#173451); color: #fff; padding: 38px 0 42px; border-bottom: 1px solid #bd955e }
+.workspace-hero h1 { font: 400 clamp(2.5rem, 5vw, 4.5rem)/1.1 Georgia, serif; letter-spacing: -.045em; margin: 12px 0 }
+.workspace-hero p { color: #d3dfed; margin: 0; line-height: 1.6 }
+.workspace-layout { display: grid; grid-template-columns: 230px minmax(0,1fr); gap: 28px; align-items: start; padding-top: 30px; padding-bottom: 60px }
+.workspace-tabs { display: flex; flex-direction: column; gap: 5px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 10px }
+.workspace-tabs button { display: flex; align-items: center; gap: 10px; border: 0; background: transparent; color: var(--muted); text-align: left; padding: 12px; border-radius: 9px; cursor: pointer; font-weight: 600 }
+.workspace-tabs button[aria-current] { background: var(--soft); color: var(--ink) }
+.workspace-tabs b, .workspace-bell b { background: #b57b29; color: #fff; font-size: .65rem; border-radius: 999px; padding: 2px 6px; margin-left: auto }
+.workspace-tabs small { padding: 12px; color: var(--muted); font-size: .72rem }
+.workspace-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: clamp(18px,3vw,36px); min-width: 0; box-shadow: var(--shadow) }
+.workspace-heading { display: flex; justify-content: space-between; align-items: start; gap: 14px; flex-wrap: wrap; margin-bottom: 20px }
+.workspace-eyebrow { color: var(--gold); letter-spacing: .15em; font-size: .68rem; font-weight: 750 }
+.workspace-panel h2 { font: 400 clamp(1.9rem,3vw,2.7rem)/1.12 Georgia,serif; letter-spacing: -.04em; margin: 8px 0 }
+.workspace-heading p, .workspace-empty p, .workspace-panel small { color: var(--muted); line-height: 1.5 }
+.workspace-filters, .workspace-fields { display: flex; align-items: center; flex-wrap: wrap; gap: 8px }
+.workspace-filters button, .workspace-button, .notice-read { border: 1px solid var(--line); color: var(--ink); background: var(--surface); border-radius: 9px; padding: 8px 13px; cursor: pointer; display: inline-flex; gap: 7px; align-items: center; font-size: .85rem }
+.workspace-filters button[aria-pressed=true] { background: #173654; color: white; border-color: #173654 }
+.workspace-filters select, .workspace-form input:not([type=checkbox]), .workspace-form select, .workspace-form textarea, .workspace-account input { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 9px; padding: 10px 12px; font: inherit; min-width: 0 }
+.workspace-empty { display: grid; justify-items: center; text-align: center; padding: 38px 12px; margin-top: 18px; border: 1px dashed var(--line); border-radius: 15px; color: var(--muted) }
+.workspace-empty h3, .workspace-empty p { margin: 8px 0 0 }
+.notice-list { display: grid; gap: 10px; margin-top: 18px }
+.notice-item { display: flex; gap: 12px; align-items: start; padding: 15px; border: 1px solid var(--line); border-radius: 13px }
+.notice-item.unread { background: var(--soft); border-left: 3px solid var(--gold) }
+.notice-symbol { width: 38px; height: 38px; flex: 0 0 38px; display: grid; place-items: center; background: var(--band); color: var(--accent); border-radius: 11px }
+.notice-item > div:nth-child(2) { flex: 1; min-width: 0; overflow-wrap: anywhere }
+.notice-item h3, .notice-item p { margin: 4px 0 }.notice-item h3 { font-size: 1rem }.notice-item p { color: var(--muted); font-size: .9rem }
+.notice-item a { display: inline-flex; align-items: center; color: var(--accent); font-size: .8rem; text-decoration: underline }
+.notice-read { padding: 6px 9px; font-size: .72rem }
+.workspace-form { display: grid; gap: 15px }.workspace-form fieldset { border: 1px solid var(--line); border-radius: 14px; padding: 15px; display: grid; gap: 12px; min-width: 0 }
+.workspace-form legend { color: var(--ink); font-weight: 700; padding: 0 6px }
+.workspace-form label:not(.workspace-check), .workspace-account label { display: grid; gap: 5px; font-size: .86rem; font-weight: 600; color: var(--muted) }
+.workspace-check { display: flex; align-items: center; gap: 9px; font-size: .9rem; cursor: pointer }
+.workspace-check input { accent-color: #315b82; width: 17px; height: 17px }
+.workspace-fields > label { flex: 1; min-width: 120px }
+.workspace-primary { justify-self: start; background: #173654; color: white; border: 0; border-radius: 10px; padding: 11px 18px; cursor: pointer; font-weight: 650 }
+.workspace-primary:disabled, .workspace-button:disabled { opacity: .55; cursor: not-allowed }
+.workspace-account, .review-row { border-top: 1px solid var(--line); margin-top: 22px; padding-top: 14px }
+.workspace-message { display: flex; justify-content: space-between; gap: 10px; background: var(--soft); border-radius: 10px; padding: 10px 13px; margin-bottom: 15px; font-size: .87rem }
+.workspace-message button, .star-picker button { border: 0; background: transparent; color: inherit; cursor: pointer }
+.star-picker { display: flex; gap: 4px; color: #ae7828 }.star-picker button { padding: 2px }
+.workspace-bell { position: relative }.workspace-bell b { position: absolute; top: -5px; right: -5px; margin: 0 }
+:root[data-text=large] { font-size: 18px }
+:root[data-motion=reduced] *, :root[data-motion=reduced] *::before, :root[data-motion=reduced] *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important }
+@media (max-width: 760px) {
+  .workspace-layout { grid-template-columns: 1fr; gap: 14px; padding-top: 16px }
+  .workspace-tabs { flex-direction: row; flex-wrap: wrap }.workspace-tabs button { padding: 8px; font-size: .8rem }.workspace-tabs small { width: 100%; padding: 4px 8px }
+  .notice-item { flex-wrap: wrap }.notice-read { margin-left: 50px }
+  .home-nav .workspace-gear { display: none }
+}

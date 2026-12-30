@@ -1,0 +1,1240 @@
+{
+  "departments": [
+    {
+      "id": "cse",
+      "name": "Computer Science & Engineering"
+    },
+    {
+      "id": "ai-ml",
+      "name": "Artificial Intelligence & Machine Learning"
+    },
+    {
+      "id": "ece",
+      "name": "Electronics & Communication Engineering"
+    },
+    {
+      "id": "ee",
+      "name": "Electrical Engineering"
+    },
+    {
+      "id": "mechanical",
+      "name": "Mechanical Engineering"
+    },
+    {
+      "id": "civil",
+      "name": "Civil Engineering"
+    },
+    {
+      "id": "math-computing",
+      "name": "Mathematics & Computing"
+    }
+  ],
+  "books": [
+    {
+      "id": "introduction-to-algorithms",
+      "title": "Introduction to Algorithms",
+      "authors": [
+        "Thomas H. Cormen",
+        "Charles E. Leiserson",
+        "Ronald L. Rivest",
+        "Clifford Stein"
+      ],
+      "department_ids": [
+        "cse"
+      ],
+      "subjects": [
+        "Algorithms"
+      ],
+      "topics": [
+        "complexity",
+        "graphs",
+        "sorting"
+      ],
+      "description": "A reference for studying algorithms, including complexity, graphs, sorting.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/introduction-to-algorithms.jpg",
+      "is_demo": true,
+      "featured": true,
+      "new_arrival": false,
+      "book_of_week": true,
+      "cover_source": "https://covers.openlibrary.org/b/id/2341462-M.jpg?default=false"
+    },
+    {
+      "id": "data-structures-and-algorithm-analysis-in-c",
+      "title": "Data Structures and Algorithm Analysis in C++",
+      "authors": [
+        "Mark Allen Weiss"
+      ],
+      "department_ids": [
+        "cse"
+      ],
+      "subjects": [
+        "Data Structures"
+      ],
+      "topics": [
+        "trees",
+        "hashing",
+        "lists"
+      ],
+      "description": "A reference for studying data structures, including trees, hashing, lists.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/data-structures-and-algorithm-analysis-in-c.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/193887-M.jpg?default=false"
+    },
+    {
+      "id": "operating-system-concepts",
+      "title": "Operating System Concepts",
+      "authors": [
+        "Abraham Silberschatz",
+        "Peter B. Galvin",
+        "Greg Gagne"
+      ],
+      "department_ids": [
+        "cse"
+      ],
+      "subjects": [
+        "Operating Systems"
+      ],
+      "topics": [
+        "processes",
+        "memory",
+        "scheduling"
+      ],
+      "description": "A reference for studying operating systems, including processes, memory, scheduling.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/operating-system-concepts.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/302591-M.jpg?default=false"
+    },
+    {
+      "id": "database-system-concepts",
+      "title": "Database System Concepts",
+      "authors": [
+        "Abraham Silberschatz",
+        "Henry F. Korth",
+        "S. Sudarshan"
+      ],
+      "department_ids": [
+        "cse"
+      ],
+      "subjects": [
+        "Database Systems"
+      ],
+      "topics": [
+        "SQL",
+        "transactions",
+        "normalization"
+      ],
+      "description": "A reference for studying database systems, including SQL, transactions, normalization.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/database-system-concepts.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/54871-M.jpg?default=false"
+    },
+    {
+      "id": "computer-networking-a-top-down-approach",
+      "title": "Computer Networking: A Top-Down Approach",
+      "authors": [
+        "James F. Kurose",
+        "Keith W. Ross"
+      ],
+      "department_ids": [
+        "cse"
+      ],
+      "subjects": [
+        "Computer Networks"
+      ],
+      "topics": [
+        "HTTP",
+        "transport",
+        "routing"
+      ],
+      "description": "A reference for studying computer networks, including HTTP, transport, routing.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "compilers-principles-techniques-and-tools",
+      "title": "Compilers: Principles, Techniques, and Tools",
+      "authors": [
+        "Alfred V. Aho",
+        "Monica S. Lam",
+        "Ravi Sethi",
+        "Jeffrey D. Ullman"
+      ],
+      "department_ids": [
+        "cse"
+      ],
+      "subjects": [
+        "Compiler Design"
+      ],
+      "topics": [
+        "parsing",
+        "lexical analysis",
+        "code generation"
+      ],
+      "description": "A reference for studying compiler design, including parsing, lexical analysis, code generation.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": true,
+      "book_of_week": false
+    },
+    {
+      "id": "artificial-intelligence-a-modern-approach",
+      "title": "Artificial Intelligence: A Modern Approach",
+      "authors": [
+        "Stuart Russell",
+        "Peter Norvig"
+      ],
+      "department_ids": [
+        "ai-ml"
+      ],
+      "subjects": [
+        "Artificial Intelligence"
+      ],
+      "topics": [
+        "search",
+        "reasoning",
+        "agents"
+      ],
+      "description": "A reference for studying artificial intelligence, including search, reasoning, agents.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": true,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "pattern-recognition-and-machine-learning",
+      "title": "Pattern Recognition and Machine Learning",
+      "authors": [
+        "Christopher M. Bishop"
+      ],
+      "department_ids": [
+        "ai-ml"
+      ],
+      "subjects": [
+        "Machine Learning"
+      ],
+      "topics": [
+        "classification",
+        "probability",
+        "regression"
+      ],
+      "description": "A reference for studying machine learning, including classification, probability, regression.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/pattern-recognition-and-machine-learning.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/9413468-M.jpg?default=false"
+    },
+    {
+      "id": "deep-learning",
+      "title": "Deep Learning",
+      "authors": [
+        "Ian Goodfellow",
+        "Yoshua Bengio",
+        "Aaron Courville"
+      ],
+      "department_ids": [
+        "ai-ml"
+      ],
+      "subjects": [
+        "Deep Learning"
+      ],
+      "topics": [
+        "neural networks",
+        "optimization",
+        "representation"
+      ],
+      "description": "A reference for studying deep learning, including neural networks, optimization, representation.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/deep-learning.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/8086288-M.jpg?default=false"
+    },
+    {
+      "id": "the-elements-of-statistical-learning",
+      "title": "The Elements of Statistical Learning",
+      "authors": [
+        "Trevor Hastie",
+        "Robert Tibshirani",
+        "Jerome Friedman"
+      ],
+      "department_ids": [
+        "ai-ml"
+      ],
+      "subjects": [
+        "Statistical Learning"
+      ],
+      "topics": [
+        "regression",
+        "trees",
+        "model selection"
+      ],
+      "description": "A reference for studying statistical learning, including regression, trees, model selection.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/the-elements-of-statistical-learning.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/8643962-M.jpg?default=false"
+    },
+    {
+      "id": "reinforcement-learning-an-introduction",
+      "title": "Reinforcement Learning: An Introduction",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "department_ids": [
+        "ai-ml"
+      ],
+      "subjects": [
+        "Reinforcement Learning"
+      ],
+      "topics": [
+        "policies",
+        "value functions",
+        "agents"
+      ],
+      "description": "A reference for studying reinforcement learning, including policies, value functions, agents.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "speech-and-language-processing",
+      "title": "Speech and Language Processing",
+      "authors": [
+        "Daniel Jurafsky",
+        "James H. Martin"
+      ],
+      "department_ids": [
+        "ai-ml"
+      ],
+      "subjects": [
+        "Natural Language Processing"
+      ],
+      "topics": [
+        "language models",
+        "parsing",
+        "text processing"
+      ],
+      "description": "A reference for studying natural language processing, including language models, parsing, text processing.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/speech-and-language-processing.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": true,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/85431-M.jpg?default=false"
+    },
+    {
+      "id": "microelectronic-circuits",
+      "title": "Microelectronic Circuits",
+      "authors": [
+        "Adel S. Sedra",
+        "Kenneth C. Smith"
+      ],
+      "department_ids": [
+        "ece"
+      ],
+      "subjects": [
+        "Electronic Circuits"
+      ],
+      "topics": [
+        "diodes",
+        "transistors",
+        "amplifiers"
+      ],
+      "description": "A reference for studying electronic circuits, including diodes, transistors, amplifiers.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/microelectronic-circuits.jpg",
+      "is_demo": true,
+      "featured": true,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/8053759-M.jpg?default=false"
+    },
+    {
+      "id": "digital-design",
+      "title": "Digital Design",
+      "authors": [
+        "M. Morris Mano",
+        "Michael D. Ciletti"
+      ],
+      "department_ids": [
+        "ece"
+      ],
+      "subjects": [
+        "Digital Electronics"
+      ],
+      "topics": [
+        "logic gates",
+        "sequential circuits",
+        "Boolean algebra"
+      ],
+      "description": "A reference for studying digital electronics, including logic gates, sequential circuits, Boolean algebra.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/digital-design.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/83869-M.jpg?default=false"
+    },
+    {
+      "id": "communication-systems",
+      "title": "Communication Systems",
+      "authors": [
+        "Simon Haykin",
+        "Michael Moher"
+      ],
+      "department_ids": [
+        "ece"
+      ],
+      "subjects": [
+        "Communication Systems"
+      ],
+      "topics": [
+        "modulation",
+        "noise",
+        "signals"
+      ],
+      "description": "A reference for studying communication systems, including modulation, noise, signals.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/communication-systems.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/3946759-M.jpg?default=false"
+    },
+    {
+      "id": "signals-and-systems",
+      "title": "Signals and Systems",
+      "authors": [
+        "Alan V. Oppenheim",
+        "Alan S. Willsky",
+        "S. Hamid Nawab"
+      ],
+      "department_ids": [
+        "ece"
+      ],
+      "subjects": [
+        "Signals and Systems"
+      ],
+      "topics": [
+        "Fourier transforms",
+        "LTI systems",
+        "convolution"
+      ],
+      "description": "A reference for studying signals and systems, including Fourier transforms, LTI systems, convolution.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/signals-and-systems.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/14380640-M.jpg?default=false"
+    },
+    {
+      "id": "modern-digital-and-analog-communication-systems",
+      "title": "Modern Digital and Analog Communication Systems",
+      "authors": [
+        "B. P. Lathi",
+        "Zhi Ding"
+      ],
+      "department_ids": [
+        "ece"
+      ],
+      "subjects": [
+        "Communication Systems"
+      ],
+      "topics": [
+        "digital modulation",
+        "sampling",
+        "transmission"
+      ],
+      "description": "A reference for studying communication systems, including digital modulation, sampling, transmission.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "electromagnetic-waves-and-antennas",
+      "title": "Electromagnetic Waves and Antennas",
+      "authors": [
+        "Sophocles J. Orfanidis"
+      ],
+      "department_ids": [
+        "ece"
+      ],
+      "subjects": [
+        "Electromagnetics"
+      ],
+      "topics": [
+        "antennas",
+        "wave propagation",
+        "transmission lines"
+      ],
+      "description": "A reference for studying electromagnetics, including antennas, wave propagation, transmission lines.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": true,
+      "book_of_week": false
+    },
+    {
+      "id": "electric-machinery",
+      "title": "Electric Machinery",
+      "authors": [
+        "A. E. Fitzgerald",
+        "Charles Kingsley Jr.",
+        "Stephen D. Umans"
+      ],
+      "department_ids": [
+        "ee"
+      ],
+      "subjects": [
+        "Electrical Machines"
+      ],
+      "topics": [
+        "motors",
+        "transformers",
+        "generators"
+      ],
+      "description": "A reference for studying electrical machines, including motors, transformers, generators.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/electric-machinery.jpg",
+      "is_demo": true,
+      "featured": true,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/4273615-M.jpg?default=false"
+    },
+    {
+      "id": "modern-power-system-analysis",
+      "title": "Modern Power System Analysis",
+      "authors": [
+        "D. P. Kothari",
+        "I. J. Nagrath"
+      ],
+      "department_ids": [
+        "ee"
+      ],
+      "subjects": [
+        "Power Systems"
+      ],
+      "topics": [
+        "load flow",
+        "fault analysis",
+        "stability"
+      ],
+      "description": "A reference for studying power systems, including load flow, fault analysis, stability.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "control-systems-engineering",
+      "title": "Control Systems Engineering",
+      "authors": [
+        "Norman S. Nise"
+      ],
+      "department_ids": [
+        "ee"
+      ],
+      "subjects": [
+        "Control Systems"
+      ],
+      "topics": [
+        "feedback",
+        "stability",
+        "root locus"
+      ],
+      "description": "A reference for studying control systems, including feedback, stability, root locus.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/control-systems-engineering.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/304864-M.jpg?default=false"
+    },
+    {
+      "id": "power-electronics-circuits-devices-and-applications",
+      "title": "Power Electronics: Circuits, Devices, and Applications",
+      "authors": [
+        "Muhammad H. Rashid"
+      ],
+      "department_ids": [
+        "ee"
+      ],
+      "subjects": [
+        "Power Electronics"
+      ],
+      "topics": [
+        "converters",
+        "inverters",
+        "switching"
+      ],
+      "description": "A reference for studying power electronics, including converters, inverters, switching.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "engineering-circuit-analysis",
+      "title": "Engineering Circuit Analysis",
+      "authors": [
+        "William H. Hayt Jr.",
+        "Jack E. Kemmerly",
+        "Steven M. Durbin"
+      ],
+      "department_ids": [
+        "ee"
+      ],
+      "subjects": [
+        "Circuit Analysis"
+      ],
+      "topics": [
+        "AC circuits",
+        "network theorems",
+        "transients"
+      ],
+      "description": "A reference for studying circuit analysis, including AC circuits, network theorems, transients.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "electric-power-distribution-engineering",
+      "title": "Electric Power Distribution Engineering",
+      "authors": [
+        "Turan Gönen"
+      ],
+      "department_ids": [
+        "ee"
+      ],
+      "subjects": [
+        "Power Systems"
+      ],
+      "topics": [
+        "distribution networks",
+        "voltage regulation",
+        "feeders"
+      ],
+      "description": "A reference for studying power systems, including distribution networks, voltage regulation, feeders.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": true,
+      "book_of_week": false
+    },
+    {
+      "id": "engineering-mechanics-dynamics",
+      "title": "Engineering Mechanics: Dynamics",
+      "authors": [
+        "R. C. Hibbeler"
+      ],
+      "department_ids": [
+        "mechanical"
+      ],
+      "subjects": [
+        "Engineering Mechanics"
+      ],
+      "topics": [
+        "kinematics",
+        "kinetics",
+        "motion"
+      ],
+      "description": "A reference for studying engineering mechanics, including kinematics, kinetics, motion.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/engineering-mechanics-dynamics.jpg",
+      "is_demo": true,
+      "featured": true,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/1111536-M.jpg?default=false"
+    },
+    {
+      "id": "mechanics-of-materials",
+      "title": "Mechanics of Materials",
+      "authors": [
+        "R. C. Hibbeler"
+      ],
+      "department_ids": [
+        "mechanical"
+      ],
+      "subjects": [
+        "Strength of Materials"
+      ],
+      "topics": [
+        "stress",
+        "strain",
+        "torsion"
+      ],
+      "description": "A reference for studying strength of materials, including stress, strain, torsion.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/mechanics-of-materials.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/88916-M.jpg?default=false"
+    },
+    {
+      "id": "thermodynamics-an-engineering-approach",
+      "title": "Thermodynamics: An Engineering Approach",
+      "authors": [
+        "Yunus A. Çengel",
+        "Michael A. Boles"
+      ],
+      "department_ids": [
+        "mechanical"
+      ],
+      "subjects": [
+        "Thermodynamics"
+      ],
+      "topics": [
+        "energy",
+        "entropy",
+        "cycles"
+      ],
+      "description": "A reference for studying thermodynamics, including energy, entropy, cycles.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/thermodynamics-an-engineering-approach.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/7361270-M.jpg?default=false"
+    },
+    {
+      "id": "fluid-mechanics-fundamentals-and-applications",
+      "title": "Fluid Mechanics: Fundamentals and Applications",
+      "authors": [
+        "Yunus A. Çengel",
+        "John M. Cimbala"
+      ],
+      "department_ids": [
+        "mechanical"
+      ],
+      "subjects": [
+        "Fluid Mechanics"
+      ],
+      "topics": [
+        "fluid flow",
+        "viscosity",
+        "pressure"
+      ],
+      "description": "A reference for studying fluid mechanics, including fluid flow, viscosity, pressure.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/fluid-mechanics-fundamentals-and-applications.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/8294029-M.jpg?default=false"
+    },
+    {
+      "id": "fundamentals-of-heat-and-mass-transfer",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "authors": [
+        "Theodore L. Bergman",
+        "Adrienne S. Lavine",
+        "Frank P. Incropera",
+        "David P. DeWitt"
+      ],
+      "department_ids": [
+        "mechanical"
+      ],
+      "subjects": [
+        "Heat Transfer"
+      ],
+      "topics": [
+        "conduction",
+        "convection",
+        "radiation"
+      ],
+      "description": "A reference for studying heat transfer, including conduction, convection, radiation.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "manufacturing-engineering-and-technology",
+      "title": "Manufacturing Engineering and Technology",
+      "authors": [
+        "Serope Kalpakjian",
+        "Steven R. Schmid"
+      ],
+      "department_ids": [
+        "mechanical"
+      ],
+      "subjects": [
+        "Manufacturing"
+      ],
+      "topics": [
+        "machining",
+        "casting",
+        "forming"
+      ],
+      "description": "A reference for studying manufacturing, including machining, casting, forming.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/manufacturing-engineering-and-technology.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": true,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/3886752-M.jpg?default=false"
+    },
+    {
+      "id": "structural-analysis",
+      "title": "Structural Analysis",
+      "authors": [
+        "R. C. Hibbeler"
+      ],
+      "department_ids": [
+        "civil"
+      ],
+      "subjects": [
+        "Structural Analysis"
+      ],
+      "topics": [
+        "beams",
+        "trusses",
+        "deflection"
+      ],
+      "description": "A reference for studying structural analysis, including beams, trusses, deflection.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/structural-analysis.jpg",
+      "is_demo": true,
+      "featured": true,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/8353683-M.jpg?default=false"
+    },
+    {
+      "id": "soil-mechanics-and-foundation-engineering",
+      "title": "Soil Mechanics and Foundation Engineering",
+      "authors": [
+        "K. R. Arora"
+      ],
+      "department_ids": [
+        "civil"
+      ],
+      "subjects": [
+        "Geotechnical Engineering"
+      ],
+      "topics": [
+        "bearing capacity",
+        "soil properties",
+        "foundations"
+      ],
+      "description": "A reference for studying geotechnical engineering, including bearing capacity, soil properties, foundations.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "surveying",
+      "title": "Surveying",
+      "authors": [
+        "B. C. Punmia",
+        "Ashok Kumar Jain",
+        "Arun Kumar Jain"
+      ],
+      "department_ids": [
+        "civil"
+      ],
+      "subjects": [
+        "Surveying"
+      ],
+      "topics": [
+        "levelling",
+        "traversing",
+        "measurements"
+      ],
+      "description": "A reference for studying surveying, including levelling, traversing, measurements.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false
+    },
+    {
+      "id": "environmental-engineering",
+      "title": "Environmental Engineering",
+      "authors": [
+        "Howard S. Peavy",
+        "Donald R. Rowe",
+        "George Tchobanoglous"
+      ],
+      "department_ids": [
+        "civil"
+      ],
+      "subjects": [
+        "Environmental Engineering"
+      ],
+      "topics": [
+        "water treatment",
+        "wastewater",
+        "air pollution"
+      ],
+      "description": "A reference for studying environmental engineering, including water treatment, wastewater, air pollution.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/environmental-engineering.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/4186395-M.jpg?default=false"
+    },
+    {
+      "id": "design-of-reinforced-concrete-structures",
+      "title": "Design of Reinforced Concrete Structures",
+      "authors": [
+        "N. Subramanian"
+      ],
+      "department_ids": [
+        "civil"
+      ],
+      "subjects": [
+        "Concrete Structures"
+      ],
+      "topics": [
+        "reinforcement",
+        "beams",
+        "columns"
+      ],
+      "description": "A reference for studying concrete structures, including reinforcement, beams, columns.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/design-of-reinforced-concrete-structures.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/12762199-M.jpg?default=false"
+    },
+    {
+      "id": "transportation-engineering-an-introduction",
+      "title": "Transportation Engineering: An Introduction",
+      "authors": [
+        "C. S. Papacostas",
+        "P. D. Prevedouros"
+      ],
+      "department_ids": [
+        "civil"
+      ],
+      "subjects": [
+        "Transportation Engineering"
+      ],
+      "topics": [
+        "traffic",
+        "transport planning",
+        "highways"
+      ],
+      "description": "A reference for studying transportation engineering, including traffic, transport planning, highways.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": null,
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": true,
+      "book_of_week": false
+    },
+    {
+      "id": "advanced-engineering-mathematics",
+      "title": "Advanced Engineering Mathematics",
+      "authors": [
+        "Erwin Kreyszig"
+      ],
+      "department_ids": [
+        "math-computing"
+      ],
+      "subjects": [
+        "Engineering Mathematics"
+      ],
+      "topics": [
+        "differential equations",
+        "linear algebra",
+        "complex analysis"
+      ],
+      "description": "A reference for studying engineering mathematics, including differential equations, linear algebra, complex analysis.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/advanced-engineering-mathematics.jpg",
+      "is_demo": true,
+      "featured": true,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/8575561-M.jpg?default=false"
+    },
+    {
+      "id": "linear-algebra-and-its-applications",
+      "title": "Linear Algebra and Its Applications",
+      "authors": [
+        "Gilbert Strang"
+      ],
+      "department_ids": [
+        "math-computing"
+      ],
+      "subjects": [
+        "Linear Algebra"
+      ],
+      "topics": [
+        "matrices",
+        "vector spaces",
+        "eigenvalues"
+      ],
+      "description": "A reference for studying linear algebra, including matrices, vector spaces, eigenvalues.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/linear-algebra-and-its-applications.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/115083-M.jpg?default=false"
+    },
+    {
+      "id": "discrete-mathematics-and-its-applications",
+      "title": "Discrete Mathematics and Its Applications",
+      "authors": [
+        "Kenneth H. Rosen"
+      ],
+      "department_ids": [
+        "math-computing"
+      ],
+      "subjects": [
+        "Discrete Mathematics"
+      ],
+      "topics": [
+        "logic",
+        "graphs",
+        "combinatorics"
+      ],
+      "description": "A reference for studying discrete mathematics, including logic, graphs, combinatorics.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/discrete-mathematics-and-its-applications.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/7083171-M.jpg?default=false"
+    },
+    {
+      "id": "numerical-analysis",
+      "title": "Numerical Analysis",
+      "authors": [
+        "Richard L. Burden",
+        "J. Douglas Faires",
+        "Annette M. Burden"
+      ],
+      "department_ids": [
+        "math-computing"
+      ],
+      "subjects": [
+        "Numerical Methods"
+      ],
+      "topics": [
+        "interpolation",
+        "root finding",
+        "numerical integration"
+      ],
+      "description": "A reference for studying numerical methods, including interpolation, root finding, numerical integration.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/numerical-analysis.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/3854073-M.jpg?default=false"
+    },
+    {
+      "id": "probability-and-random-processes",
+      "title": "Probability and Random Processes",
+      "authors": [
+        "Geoffrey Grimmett",
+        "David Stirzaker"
+      ],
+      "department_ids": [
+        "math-computing"
+      ],
+      "subjects": [
+        "Probability"
+      ],
+      "topics": [
+        "random variables",
+        "stochastic processes",
+        "expectation"
+      ],
+      "description": "A reference for studying probability, including random variables, stochastic processes, expectation.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/probability-and-random-processes.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": false,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/1136515-M.jpg?default=false"
+    },
+    {
+      "id": "introduction-to-linear-optimization",
+      "title": "Introduction to Linear Optimization",
+      "authors": [
+        "Dimitris Bertsimas",
+        "John N. Tsitsiklis"
+      ],
+      "department_ids": [
+        "math-computing"
+      ],
+      "subjects": [
+        "Optimization"
+      ],
+      "topics": [
+        "linear programming",
+        "duality",
+        "simplex"
+      ],
+      "description": "A reference for studying optimization, including linear programming, duality, simplex.",
+      "semester": null,
+      "publisher": null,
+      "isbn": null,
+      "cover_url": "/assets/covers/introduction-to-linear-optimization.jpg",
+      "is_demo": true,
+      "featured": false,
+      "new_arrival": true,
+      "book_of_week": false,
+      "cover_source": "https://covers.openlibrary.org/b/id/8665134-M.jpg?default=false"
+    }
+  ]
+}
