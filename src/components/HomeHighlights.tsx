@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowRight, ArrowUpRight, Bell, BookOpen, Mail, MessageSquare, Sparkles, Star } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Bell, BookOpen, MessageSquare, Sparkles, Star } from 'lucide-react'
 import { aiTools } from '../data/ai-tools'
 import { collectNotices } from '../lib/library-notices'
 import { useLibraryWorkspace, type LibraryNotice } from '../lib/library-preferences'
@@ -45,11 +45,7 @@ export function HomeUpdates() {
   </motion.section></div>
 }
 export function HomeContact() {
-  return <section id="contact" className="section container"><div className="home-contact">
-    <div><div className="kicker"><span /> LIBRARY SUPPORT</div><h2>Contact the library</h2>
-      <p>For library enquiries, reach the SCE Digital Library team by email.</p></div>
-    <a className="primary-button" href="mailto:vivekartprofile@gmail.com"><Mail size={17} /> Email the library</a>
-  </div><ContactForm /></section>
+  return <section id="contact" className="section container"><ContactForm /></section>
 }
 export function HomeServiceActions() {
   return <div className="home-service-actions">

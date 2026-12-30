@@ -7,6 +7,7 @@ import RequestsPage from './pages/Requests'
 import StudySuite from './pages/StudySuite'
 import AiHub from './pages/AiHub'
 import LibrarySettings from './pages/LibrarySettings'
+import AIPet from './components/AIPet'
 import { initializePreferences } from './lib/library-preferences'
 import './styles.css'
 import './home-premium.css'
@@ -28,7 +29,7 @@ function Root() {
       return () => cancelAnimationFrame(frame)
     }
   }, [hash])
-  return <div className="route-enter" key={hash.startsWith('#/') ? hash : 'home'}><Page hash={hash} /></div>
+  return <><div className="route-enter" key={hash.startsWith('#/') ? hash : 'home'}><Page hash={hash} /></div><AIPet /></>
 }
 
 function Page({ hash }: { hash: string }) {

@@ -108,18 +108,18 @@ function App() {
     }} />
     <main id="main">
       <section className="hero" id="discover">
-        <div className="hero-photo" ref={photoRef} role="img" aria-label="SCE Central Library entrance" />
+        <div className="hero-photo" ref={photoRef} role="img" aria-label="SCE Digital Library entrance" />
         <div className="hero-shade" />
         <div className="hero-grid" />
         <div className="floating-books" aria-hidden="true"><div className="float-book one"><span /></div><div className="float-book two"><span /></div><div className="float-book three"><span /></div></div>
         <div className="container hero-inner">
           <motion.div className="hero-copy" initial={reduced ? false : { opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.65 }}>
-            <div className="hero-label"><span className="label-line" /> SCE CENTRAL LIBRARY <span className="label-line short" /></div>
+            <div className="hero-label"><span className="label-line" /> SCE DIGITAL LIBRARY <span className="label-line short" /></div>
             <h1>Knowledge, <em>within reach.</em></h1>
             <p>Discover the digital home of Supaul College of Engineering’s library. Explore collections, research resources and spaces for learning.</p>
             <div className="hero-actions"><a className="primary-button" href="#collections">Explore collections <ArrowRight size={18} /></a><a className="outline-button" href="#resources">Digital resources <ArrowUpRight size={17} /></a></div>
           </motion.div>
-          <div className="photo-caption"><span className="caption-dot" /> SCE Central Library <span className="caption-divider" /> Supaul, Bihar</div>
+          <div className="photo-caption"><span className="caption-dot" /> SCE Digital Library <span className="caption-divider" /> Supaul, Bihar</div>
         </div>
         <div className="hero-bottom container"><a href="#overview"><ArrowDown size={15} /> Scroll to explore</a></div>
       </section>
